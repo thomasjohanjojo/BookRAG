@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "category": "single_hop_factual",
+    "question": "According to Mark McClish, how do hand-to-face gestures differ by age when a child, a teenager, and an adult tell a lie?",
+    "ground_truth": "When a child tells a lie, they may cup one or both hands completely over their mouth. A teenager typically brings a hand to the face and gently rubs their lips with their fingers rather than covering the mouth, while an adult usually touches their nose instead of their mouth.",
+    "source_pages": [9, 10]
+  },
+  {
+    "id": 2,
+    "category": "single_hop_factual",
+    "question": "Why does a deceptive person engage in grooming gestures such as adjusting clothing or running fingers through already combed hair?",
+    "ground_truth": "Grooming gestures indicate stress and possible deception because the person subconsciously believes that if they look their best, their deceptive answers will look good too.",
+    "source_pages": [10]
+  },
+  {
+    "id": 3,
+    "category": "single_hop_factual",
+    "question": "What physical sensation causes some deceptive people to rub the back of their neck or tug on their shirt collar?",
+    "ground_truth": "For individuals who do not visibly blush, the stress of telling an untruth can cause a tingling sensation in the face and neck, prompting them to rub the back of their neck or tug on their shirt collar to circulate air and cool down.",
+    "source_pages": [10]
+  },
+  {
+    "id": 4,
+    "category": "single_hop_factual",
+    "question": "What percentage of the time do most people maintain eye contact during normal conversation, and how do young children versus older deceptive adults deviate from it?",
+    "ground_truth": "Most people maintain eye contact about 50% of the time. A young child who is lying typically looks away continually and maintains very little eye contact, whereas an older deceptive person overcompensates by staring intently without looking away.",
+    "source_pages": [10, 11]
+  },
+  {
+    "id": 5,
+    "category": "single_hop_factual",
+    "question": "Which direction does a right-handed person look when recalling a truthful memory versus making up a deceptive story?",
+    "ground_truth": "A right-handed person looks to their left when accessing the memory part of the brain to give a truthful answer, and looks to their right when relying on the creative part of the brain to fabricate a story.",
+    "source_pages": [11]
+  },
+  {
+    "id": 6,
+    "category": "single_hop_factual",
+    "question": "What are the three core differences Mark McClish identifies when comparing nonverbal communication with Statement Analysis?",
+    "ground_truth": "Nonverbal communication requires establishing baseline norms, is not specific, and requires the subject to be physically present, whereas Statement Analysis requires no baseline norms, is very specific, and does not require the subject's presence.",
+    "source_pages": [13]
+  },
+  {
+    "id": 7,
+    "category": "single_hop_factual",
+    "question": "What words did Atlanta Olympic bombing suspect Richard Jewell use in July and September 1996 that demonstrated a true denial of guilt?",
+    "ground_truth": "Richard Jewell repeatedly stated 'No, sir I didn't,' 'I didn't do it,' and 'because I did not do it,' which are direct denials rarely made by a guilty person.",
+    "source_pages": [15, 16]
+  },
+  {
+    "id": 8,
+    "category": "single_hop_factual",
+    "question": "What are the four interviewing mistakes Mark McClish warns against when phrasing questions?",
+    "ground_truth": "Interviewers should avoid asking compound questions that combine two or more inquiries, failing to ask specific probing questions, asking leading questions that contain the answer within the question, and finishing an interviewee's answer when they hesitate.",
+    "source_pages": [18, 19, 20, 21, 22, 23]
+  },
+  {
+    "id": 9,
+    "category": "single_hop_factual",
+    "question": "What did the words 'trying' and 'as possible' reveal when a Deputy U.S. Marshal applicant said, 'You know, I am trying to be as honest as possible'?",
+    "ground_truth": "The word 'trying' means attempting without succeeding, showing the applicant was not being truthful, while 'as possible' showed that his honesty had a limitation up to a certain point.",
+    "source_pages": [25, 26]
+  },
+  {
+    "id": 10,
+    "category": "single_hop_factual",
+    "question": "What is the difference between saying 'all I know' and saying 'all I can say' in Statement Analysis?",
+    "ground_truth": "Saying 'all I know' indicates the speaker is limited only by their knowledge and is sharing what they have, whereas 'all I can say' indicates the speaker has additional information they are restricted from sharing or choosing to withhold.",
+    "source_pages": [31, 32]
+  },
+  {
+    "id": 11,
+    "category": "single_hop_factual",
+    "question": "How did a missing pronoun betray the man who claimed his wife was gunned down during a robbery?",
+    "ground_truth": "When describing the aftermath of his wife being shot, he said 'Grabbed the gun' and 'Chased after them' without using the pronoun 'I,' revealing he did not actually perform those actions and was later convicted of murdering his wife.",
+    "source_pages": [36, 37]
+  },
+  {
+    "id": 12,
+    "category": "single_hop_factual",
+    "question": "How did the pronouns in the JonBenet Ramsey ransom note indicate that it was not written by a terrorist group or foreign faction?",
+    "ground_truth": "Although the note began by claiming to represent a small foreign faction using plural pronouns like 'we' and 'our,' the writer later shifted to singular pronouns such as 'my instructions' and 'I may call you,' showing the crime was committed by one individual rather than a group.",
+    "source_pages": [42, 43]
+  },
+  {
+    "id": 13,
+    "category": "single_hop_factual",
+    "question": "In the biblical story of King Solomon and the two mothers, how did the order of words reveal the true mother before Solomon drew his sword?",
+    "ground_truth": "The true mother mentioned the living child first ('The living one is my son and the dead one is your son') because her priority was getting her living son back, whereas the deceitful mother mentioned the dead child first ('the dead one is your son and the living one is my son').",
+    "source_pages": [49, 50]
+  },
+  {
+    "id": 14,
+    "category": "single_hop_factual",
+    "question": "What are the three ways time references in a statement can expose deception?",
+    "ground_truth": "Time references expose deception when there is an unexplained block of missing time, when time references appear out of chronological sequence, or when the stated travel or activity times do not realistically add up.",
+    "source_pages": [53, 54, 55]
+  },
+  {
+    "id": 15,
+    "category": "single_hop_factual",
+    "question": "How did Milwaukee jail inmate Anthony Turner stage a fake rape in his neighborhood to create a DNA match?",
+    "ground_truth": "Anthony Turner smuggled his semen out of jail in a sealed, flattened ketchup condiment packet mailed to his mother, who gave it to a recruited victim to place on her thighs and underwear before calling the police.",
+    "source_pages": [57]
+  },
+  {
+    "id": 16,
+    "category": "single_hop_factual",
+    "question": "Why should an interviewer give a subject a pen instead of a pencil when asking them to write a statement?",
+    "ground_truth": "A pencil allows the writer to erase mistakes, resulting in lost information, whereas a pen forces them to draw a single line through errors so the interviewer can still read and analyze the crossed-out words.",
+    "source_pages": [70]
+  },
+  {
+    "id": 17,
+    "category": "single_hop_factual",
+    "question": "What are the expected percentage breakdowns for the before, during, and after segments of a truthful written story, and which segment reveals deception?",
+    "ground_truth": "A truthful story consists of approximately 25% before the incident, 50% during the incident, and 25% after the incident. Deception is typically revealed when the after-incident segment is significantly shorter than 25%.",
+    "source_pages": [82, 83]
+  },
+  {
+    "id": 18,
+    "category": "single_hop_factual",
+    "question": "What crucial fact did the employee omit in his written statement about finding Mr. Johnson's office door and safe open?",
+    "ground_truth": "The employee stated that he saw the office door and safe open and reported the theft to his boss, but he never stated that the money was missing from the safe.",
+    "source_pages": [86, 87]
+  },
+  {
+    "id": 19,
+    "category": "single_hop_factual",
+    "question": "What spelling error in Bruno Hauptmann's personal notebook linked his handwriting to the Lindbergh ransom notes?",
+    "ground_truth": "Both Bruno Hauptmann's notebook and the Lindbergh ransom note spelled the word 'boat' as 'b-o-a-d.'",
+    "source_pages": [163, 164]
+  },
+  {
+    "id": 20,
+    "category": "single_hop_factual",
+    "question": "Besides the five holes holding Lindbergh ransom money in Bruno Hauptmann's garage board, what did Hauptmann admit he hid in the sixth larger hole?",
+    "ground_truth": "After initially evading the prosecutor's question, Bruno Hauptmann admitted that he put a small pistol in the sixth larger hole.",
+    "source_pages": [165]
+  },
+  {
+    "id": 21,
+    "category": "paraphrased_semantic",
+    "question": "Why do suspects usually omit incriminating details rather than inventing outright falsehoods during open-ended questioning?",
+    "ground_truth": "People avoid telling outright lies because knowingly lying induces physical stress and betraying body movements, and because they do not know what contradicting evidence the interviewer already possesses; instead, they provide truthful statements while withholding damaging facts.",
+    "source_pages": [14, 15]
+  },
+  {
+    "id": 22,
+    "category": "paraphrased_semantic",
+    "question": "How do qualifying adverbs such as 'really' or 'actually' allow someone to mislead an investigator without telling a direct falsehood?",
+    "ground_truth": "Adding unnecessary qualifiers like 'really' or 'actually' (such as saying 'I didn't really hear from her' or 'The last time I actually saw him was a week ago') softens a statement so it remains technically true while creating the false impression of total ignorance or absence.",
+    "source_pages": [27, 57, 74, 75]
+  },
+  {
+    "id": 23,
+    "category": "paraphrased_semantic",
+    "question": "Why does Mark McClish warn against summarizing or paraphrasing a witness's account instead of recording their exact words?",
+    "ground_truth": "Paraphrasing leaves out subtle details and projects the listener's own assumptions onto the speaker—for instance, interpreting 'I am the only guard on duty during that shift' to mean nobody else was in the building, when off-duty guards or non-guards could have been present.",
+    "source_pages": [33]
+  },
+  {
+    "id": 24,
+    "category": "paraphrased_semantic",
+    "question": "How can mismatches in grammatical tense reveal deception when questioning someone about past behavior or a missing child?",
+    "ground_truth": "When asked about past actions (such as 'Have you ever used illegal drugs?'), a deceptive person often answers in the present tense ('I don't use illegal drugs') to avoid lying about the past. Conversely, a parent responsible for a missing child's death will often slip and refer to the child in the past tense ('She was a great kid') rather than the present tense.",
+    "source_pages": [44, 45]
+  },
+  {
+    "id": 25,
+    "category": "paraphrased_semantic",
+    "question": "What does it signal when an interviewee adds religious oaths or expressions emphasizing their candor, such as 'honest to God' or 'to tell the truth'?",
+    "ground_truth": "Using phrases designed to emphasize truthfulness—such as 'Honest to God,' 'To be honest,' 'To tell the truth,' 'Truthfully,' or 'I swear to God'—indicates that the speaker is likely giving a deceptive answer.",
+    "source_pages": [56, 57, 58]
+  },
+  {
+    "id": 26,
+    "category": "paraphrased_semantic",
+    "question": "What are the two reasons a person responds to a direct inquiry by asking a question back?",
+    "ground_truth": "Answering a question with a question either avoids answering entirely so the speaker can withhold incriminating information without lying, or acts as a stalling tactic (such as repeating the question) to buy time to think about how much to reveal.",
+    "source_pages": [66, 67, 68]
+  },
+  {
+    "id": 27,
+    "category": "paraphrased_semantic",
+    "question": "What did the extra preposition 'over' in the phrase 'watching over your daughter' suggest in the JonBenet Ramsey ransom note?",
+    "ground_truth": "Kidnappers guarding a live hostage closely 'watch' them to prevent escape, whereas 'watching over' implies keeping a distance—indicating the writer already knew JonBenet was dead and could not go anywhere.",
+    "source_pages": [76, 77]
+  },
+  {
+    "id": 28,
+    "category": "paraphrased_semantic",
+    "question": "How does an unexplained shift in nouns used to name the same object expose fabrication in a witness's narrative?",
+    "ground_truth": "Under the concept of an internal dictionary, truthful speakers consistently use the exact same word for an object unless a justifiable change occurs (such as calling a functioning automobile a 'car' and a disabled one a 'vehicle'). Switching terms without justification, such as alternating between 'pistol' and 'gun,' indicates the speaker is making up the story.",
+    "source_pages": [78, 79, 80, 81]
+  },
+  {
+    "id": 29,
+    "category": "paraphrased_semantic",
+    "question": "What omission in Steven Truscott's 1971 memoir regarding his stay of execution suggested he was guilty of murdering Lynne Harper?",
+    "ground_truth": "When hoping for another miracle after his stay of execution, Truscott wished for 'an appeal, a new trial, even an acquittal,' but never wished for the real killer to be caught and confess—something an innocent person on death row would consider the greatest miracle.",
+    "source_pages": [87, 88]
+  },
+  {
+    "id": 30,
+    "category": "paraphrased_semantic",
+    "question": "How did KROQ radio hosts Kevin Ryder and Gene 'Bean' Baxter betray that their on-air murder confession call was a staged publicity stunt?",
+    "ground_truth": "Neither DJ answered yes or no to whether it was a hoax; Baxter used 'all we can say' and ended with 'Really,' while Ryder distanced himself with 'you do not cross,' stuttered ('Um, I, I, I'), and added the unnecessary phrase 'sit down,' recalling when the DJs sat down together to plan the hoax.",
+    "source_pages": [89, 90, 91, 92]
+  },
+  {
+    "id": 31,
+    "category": "paraphrased_semantic",
+    "question": "Why did Timothy McVeigh's courtroom plea of 'not guilty' and his statement 'I'm not guilty' fail to count as a factual denial of the Oklahoma City bombing?",
+    "ground_truth": "At an arraignment, 'not guilty' is merely a procedural answer to 'How do you plea?' rather than saying 'I didn't do it,' and saying 'I'm not guilty' can mean feeling no personal remorse for an act he believed was justified.",
+    "source_pages": [98, 100, 101]
+  },
+  {
+    "id": 32,
+    "category": "paraphrased_semantic",
+    "question": "Why did O.J. Simpson's civil-trial reply 'That's absolutely not true' fail to answer Daniel Petrocelli's questions about killing Nicole Brown Simpson and Ronald Goldman?",
+    "ground_truth": "Saying 'That is not true' verifies a declarative statement rather than answering a yes-or-no question like 'didn't you?' or 'did you or did you not?'—leaving it ambiguous what was untrue and avoiding a direct 'I did not.'",
+    "source_pages": [121, 122]
+  },
+  {
+    "id": 33,
+    "category": "paraphrased_semantic",
+    "question": "How did President Bill Clinton's definitions of 'sexual relationship' and 'sexual relations' let him claim his January 1998 denials were 'legally accurate'?",
+    "ground_truth": "Clinton treated 'sexual relationship' and 'sexual relations' as referring strictly to two-way sexual intercourse rather than receiving oral sex, and in his Paula Jones deposition relied on a broad agreed definition where intentional touching through clothing constituted sexual relations.",
+    "source_pages": [173, 174, 175, 177, 178, 182, 183, 187, 188]
+  },
+  {
+    "id": 34,
+    "category": "multi_hop_synthesis",
+    "question": "How did O.J. Simpson's June 17, 1994 suicide letter and his 1995 book 'I Want To Tell You' both reveal guilt through crossed-out words, pronouns, and numerical scales?",
+    "ground_truth": "In his June 17, 1994 letter, Simpson crossed out 'I had' in 'everyone understand I had nothing to do with Nicole's murder,' removing himself from the denial, reversed 'ups and downs' to 'downs and ups,' and offered no denial for Ronald Goldman. In his 1995 book, he accepted responsibility with the possessive pronoun 'my' in 'my guilt' and rated his innocence at 'one hundred percent' while rating his trust in Nicole at 'one thousand percent.'",
+    "source_pages": [37, 38, 72, 73, 80, 112, 113, 114, 116]
+  },
+  {
+    "id": 35,
+    "category": "multi_hop_synthesis",
+    "question": "How did O.J. Simpson's 1998 ESPN 'UpClose' interview contradict the denials he gave during his 1996 BET interview?",
+    "ground_truth": "In his January 1996 BET interview, Simpson tied his denials directly to the claim that he was incapable of killing ('I didn't kill anybody; I could not kill anybody'). Two years later on ESPN's UpClose, he admitted he would be capable of killing to protect Nicole or his children, proving his earlier claim was false.",
+    "source_pages": [117, 118]
+  },
+  {
+    "id": 36,
+    "category": "multi_hop_synthesis",
+    "question": "In the Susan Smith case, what specific pronoun shifts and verb tense mistakes betrayed her false carjacking story and her written confession?",
+    "ground_truth": "During her public plea, Smith referred to the alleged single male carjacker using the vague and plural pronouns 'whoever' and 'they,' and referred to her missing children in the past tense ('My children wanted me. They needed me'). Later, in her written confession, she distanced herself from drowning her sons by shifting from 'my car' to 'the car' when describing standing outside it at the lake.",
+    "source_pages": [40, 41, 42, 45]
+  },
+  {
+    "id": 37,
+    "category": "multi_hop_synthesis",
+    "question": "What linguistic indicators across James Earl Ray's 1969 guilty plea, 1977 congressional testimony, and 1997 Larry King interview suggested he killed Dr. Martin Luther King, Jr. and invented 'Raoul'?",
+    "ground_truth": "At his 1969 guilty plea, Ray volunteered unprompted that 'no one has used pressure' and accepted being 'legally guilty.' At his 1977 House Select Committee hearing, he promised to take responsibility for the King case if proven he returned to Atlanta on April 1, which a Piedmont Laundry receipt confirmed. In his 1997 Larry King interview, he failed to clearly answer a four-part compound question and distanced himself from his alleged handler by calling him 'this Raoul,' indicating Raoul never existed.",
+    "source_pages": [19, 138, 139, 140, 141, 142, 147]
+  },
+  {
+    "id": 38,
+    "category": "multi_hop_synthesis",
+    "question": "How did Bruno Hauptmann's statements during his 1934 police interrogations, 1935 trial testimony, and pre-execution letter all fall short of a true denial?",
+    "ground_truth": "In his September 1934 interrogations, Hauptmann lied about where he got the gold certificates, told J. Edgar Hoover that telling the truth would put him in a 'more difficult spot,' and failed to answer when he first disturbed the box. At his 1935 trial, he gave weak denials ('Certainly not' about building the ladder) and admitted he stood on his earlier testimony only 'to a certain extent.' In his pre-execution letter, he compared himself to 'any one in the world' and said 'I knew nothing about' the crime, never stating 'I did not kill the Lindbergh baby.'",
+    "source_pages": [155, 156, 157, 159, 161, 162, 167, 168, 170]
+  },
+  {
+    "id": 39,
+    "category": "multi_hop_synthesis",
+    "question": "What deceptive indicators appeared in both Michael Jackson's December 1993 satellite statement and his June 1995 interview with Diane Sawyer?",
+    "ground_truth": "In his December 1993 statement, Jackson never said 'I did not molest this boy,' denying only 'disgusting statements made recently' and claiming to be 'innocent of any wrongdoing.' In his June 1995 Diane Sawyer interview, he answered a compound question with 'Never, ever,' stalled by repeating Sawyer's question ('To someone who does that? What I think should be done?'), took three prompts to explain why he settled, and admitted any child could come into his bed.",
+    "source_pages": [126, 127, 128, 129, 130, 131, 132]
+  },
+  {
+    "id": 40,
+    "category": "multi_hop_synthesis",
+    "question": "How did Bill Clinton's language across his 1992 Gennifer Flowers interview, January 1998 Lewinsky statements, and August 17, 1998 grand jury testimony rely on qualifiers and tense shifts?",
+    "ground_truth": "In 1992, Clinton qualified his contact with Gennifer Flowers by saying 'I didn't really hear from her.' In January 1998, he used the present tense ('There is not a sexual relationship') and refused to answer whether he spoke with Lewinsky about her deposition. Finally, in his August 17, 1998 grand jury testimony, he admitted he failed to tell the truth in his Paula Jones deposition by stating, 'I believed I was bound to be truthful, and I tried to be.'",
+    "source_pages": [26, 27, 173, 174, 175, 177, 189]
+  },
+  {
+    "id": 41,
+    "category": "multi_hop_synthesis",
+    "question": "What combined clues from the JonBenet Ramsey ransom note and John and Patsy Ramsey's May 1, 1997 press interview raised questions for Mark McClish?",
+    "ground_truth": "The ransom note shifted from plural ('we/our') to singular ('my/I') pronouns and used 'watching over' rather than 'watching,' indicating a lone perpetrator who already knew JonBenet was dead. Later, in their May 1, 1997 press interview, neither John nor Patsy Ramsey directly answered 'yes' when asked if they wanted the death penalty for JonBenet's killer—John said he wanted 'the most severe penalty' and Patsy only nodded silently.",
+    "source_pages": [42, 43, 62, 76, 77]
+  },
+  {
+    "id": 42,
+    "category": "multi_hop_synthesis",
+    "question": "How did Tonya Harding's January 11, 1994 statement foreshadow her January 27 admission, and why did Connie Chung misinterpret it on CBS's 'Eye to Eye'?",
+    "ground_truth": "On January 11, 1994, Harding said 'I don't know for sure anything about what's going on at all,' using the qualifier 'for sure' to indicate she did know something without knowing every detail. When she admitted on January 27 that she failed to report things she learned after Nationals, Connie Chung falsely claimed Harding had contradicted her earlier statement.",
+    "source_pages": [30, 31]
+  },
+  {
+    "id": 43,
+    "category": "multi_hop_synthesis",
+    "question": "Which two qualifying words in sportscaster Marv Albert's March 1997 statement showed he might not fight the charges or be cleared before his September 1997 guilty plea?",
+    "ground_truth": "Marv Albert said he 'intend[ed]' to vigorously defend himself—which expresses a goal rather than a certainty ('I will')—and said he was 'confident' he would be exonerated, leaving open the possibility in his mind that he would not be cleared.",
+    "source_pages": [28, 29]
+  },
+  {
+    "id": 44,
+    "category": "negative_control",
+    "question": "What physiological brainwave patterns on an EEG machine does Mark McClish recommend using to verify deception during an interrogation?",
+    "ground_truth": "I cannot answer this based on the provided documents.",
+    "source_pages": []
+  },
+  {
+    "id": 45,
+    "category": "negative_control",
+    "question": "How does Pamela Meyer's book 'Liespotting' define microexpressions in corporate negotiations?",
+    "ground_truth": "I cannot answer this based on the provided documents.",
+    "source_pages": []
+  },
+  {
+    "id": 46,
+    "category": "negative_control",
+    "question": "What numerical scoring thresholds does Mark McClish provide for the Utah Zone Comparison Polygraph Test?",
+    "ground_truth": "I cannot answer this based on the provided documents.",
+    "source_pages": []
+  },
+  {
+    "id": 47,
+    "category": "negative_control",
+    "question": "How does Mark McClish apply Paul Ekman's Facial Action Coding System (FACS) action units to written confessions?",
+    "ground_truth": "I cannot answer this based on the provided documents.",
+    "source_pages": []
+  },
+  {
+    "id": 48,
+    "category": "negative_control",
+    "question": "What Statement Analysis findings does Mark McClish present regarding Amanda Knox's 2007 police interrogation in Italy?",
+    "ground_truth": "I cannot answer this based on the provided documents.",
+    "source_pages": []
+  },
+  {
+    "id": 49,
+    "category": "negative_control",
+    "question": "Which pronoun shifts did Mark McClish identify in Richard Nixon's Watergate White House tapes?",
+    "ground_truth": "I cannot answer this based on the provided documents.",
+    "source_pages": []
+  },
+  {
+    "id": 50,
+    "category": "negative_control",
+    "question": "What functional MRI (fMRI) blood-oxygen-level-dependent thresholds does the book recommend for detecting lies in court?",
+    "ground_truth": "I cannot answer this based on the provided documents.",
+    "source_pages": []
+  }
+]

@@ -56,6 +56,7 @@ class OllamaGenerator(GeneratorAbstractBaseClass):
         system_instruction = (
             "You are an autonomous AI agent equipped with file-writing tools. "
             "Use the provided context to find information. "
+            "Only use the tool call if the user explicitly asks you to."
             "If the user asks you to save, write, or export a document, you MUST use the provided tool. "
             "Do NOT output conversational confirmation text when using a tool; just execute the tool directly. "
             "Always cite your sources and page numbers based on the context tags."

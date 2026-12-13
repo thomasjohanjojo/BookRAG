@@ -50,40 +50,7 @@ class BookRAGGraph:
         # Appendable message history
         messages: Annotated[list, add_messages]
 
-    def ask_user_node(self, state: BookState):
-        """Prompts the user to choose an action and collects the necessary input."""
-        print("\n" + "="*30)
-        print("      SYSTEM MAIN MENU")
-        print("="*30)
     
-        # Get the user's choice
-        choice = input("Would you like to 'ingest' a document or 'query' or 'exit' the system? ").strip().lower()
-    
-        if choice == "ingest":
-            user_pdf_path = input("Please enter the path to the PDF: ").strip()
-            return {
-                "action": "ingest", 
-                "pdf_path": user_pdf_path
-            }
-        
-        elif choice == "query":
-            user_question = input("What is your question? ").strip()
-            return {
-                "action": "query", 
-                "querry": user_question
-            }
-        elif choice == "exit":
-            return {
-                "action": "exit"
-            }
-        
-        else:
-            print("Invalid choice. Defaulting to 'query'...")
-            return {
-                "action": "query", 
-                "querry": "Summarize the document."
-            }
-
     def ingest_node(self, state: BookState):
         """Phase 1: Read the PDF, chunk it, embed it, and store it."""
         print(f"--- Starting Ingestion for {state.get("pdf_path","")} ---")
@@ -163,20 +130,20 @@ class BookRAGGraph:
             "response_from_llm": content_text
         }
 
-    def conditional_routing_after_choice_function(self, state: BookState):
-        if(state["action"] == "query") :
-            return "retrieve"
-        elif(state["action"] == "ingest"):
+    def conditional_routing_at_the_start_into_ingest_or_retrieve(self, state: BookState):
+        """Routes the graph into the ingest path or generate path based on the action indicated in the state"""
+        if state.get("action") == "ingest":
             return "ingest"
-        elif(state["action"] == "exit"):
-            return "exit"
-
+        return "retrieve"
+    
     def conditional_routing_after_generate(self, state: BookState):
         """Checks if the last message contains tool calls."""
         messages = state.get("messages", [])
         if messages and getattr(messages[-1], "tool_calls", None):
             return "tools"
-        return "ask_user"
+        return "end"
+
+    
 
     
 
@@ -185,32 +152,34 @@ class BookRAGGraph:
 
         tool_node = ToolNode(tools=[self.write_to_document_tool])
 
-        builder.add_node("ask_user",self.ask_user_node)
         builder.add_node("ingest", self.ingest_node)
         builder.add_node("retrieve", self.retrieve_node)
         builder.add_node("generate", self.generate_node)
         # Add the ToolNode to the graph
         builder.add_node("tools", tool_node)
         # ... add edges and compile ...
-        builder.add_edge(START, "ask_user")
-        builder.add_edge("ingest", "ask_user")
+        builder.add_edge("ingest", END)
         builder.add_edge("retrieve", "generate")
         # NEW: After the tool runs, loop back to the generator
         builder.add_edge("tools", "generate")
 
         # ... conditional edges...
-        builder.add_conditional_edges("ask_user", self.conditional_routing_after_choice_function, 
-                                      {
-                                          "ingest": "ingest",
-                                          "retrieve": "retrieve",
-                                          "exit": END
-                                      })
+        builder.add_conditional_edges(
+            START,
+            self.conditional_routing_at_the_start_into_ingest_or_retrieve,
+            {
+                "ingest":"ingest",
+                "retrieve":"retrieve",
+            }
+        )
+
+
         builder.add_conditional_edges(
             "generate",
             self.conditional_routing_after_generate,
             {
                 "tools": "tools",
-                "ask_user": "ask_user"
+                "end": END,
             }
             )
         
@@ -236,15 +205,35 @@ if __name__ == "__main__":
 
     # === WORKFLOW TOGGLES ===
     
-    # Create an empty initial state to satisfy your BookState TypedDict
-    initial_state = {
-        "action": "",
-        "pdf_path": "",
-        "querry": "",
-        "retrieved_chunks_and_metadata_tuple": ([], []),
-        "response_from_llm": "",
-        "messages": []
-    }
-    
-    # Trigger the graph execution
-    bookRAGGraphObject.graph.invoke(initial_state)
+      
+    while True:
+        print("\n" + "=" * 30)
+        print("      SYSTEM MAIN MENU")
+        print("=" * 30)
+        choice = input("Would you like to 'ingest' a document or 'query' or 'exit' the system? ").strip().lower()
+
+        if choice == "exit":
+            break
+
+        # Build a fresh state per turn so previous messages/chunks do not bleed over
+        initial_state = {
+            "action": "",
+            "pdf_path": "",
+            "querry": "",
+            "retrieved_chunks_and_metadata_tuple": ([], []),
+            "response_from_llm": "",
+            "messages": [],
+        }
+
+        if choice == "ingest":
+            initial_state["action"] = "ingest"
+            initial_state["pdf_path"] = input("Please enter the path to the PDF: ").strip()
+        elif choice == "query":
+            initial_state["action"] = "query"
+            initial_state["querry"] = input("What is your question? ").strip()
+        else:
+            print("Invalid choice. Defaulting to 'query'...")
+            initial_state["action"] = "query"
+            initial_state["querry"] = "Summarize the document."
+
+        bookRAGGraphObject.graph.invoke(initial_state)

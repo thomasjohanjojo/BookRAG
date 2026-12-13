@@ -4,22 +4,35 @@ A minimalist RAG pipeline for querying PDF books. It will also:
 
 
 # Project-Structure
+```text
 BookRAG/
-chunker.py
-embedder.py
-vectorStoreAndRetrieve.py
-generator.py
-main.py.
-//TESTS
-test_chunker.py
-test_embedder.py
-test_vectorStoreAndRetrieve.py
-test_generator.py
-/Interfaces
-ChunkerAbstractBaseClass.py
-EmbedderAbstractBaseClass.py
-VectorStoreAndRetrieveAbstractBaseClass.py
-GeneratorAbstractBaseClass.py
+├── Abstract_Contract_Test_Classes/
+│   └── test_document_writer_contract.py
+├── AI_Tools/
+│   └── DocxDocumentWriter.py
+├── Interfaces/
+│   ├── ChunkerAbstractBaseClass.py
+│   ├── DocumentWriterToolAbstractBaseClass.py
+│   ├── EmbedderAbstractBaseClass.py
+│   ├── GeneratorAbstractBaseClass.py
+│   └── VectorStoreAndRetrieveAbstractBaseClass.py
+├── chroma_db/
+├── data/
+├── chunker.py
+├── embedder.py
+├── generator.py
+├── main.py
+├── VectorStoreAndRetrieve.py
+├── test_chunker.py
+├── test_docx_document_writer.py
+├── test_embedder.py
+├── test_generator.py
+├── test_vectorStoreAndRetrieve.py
+├── requirements.txt
+├── run_rag.bat
+├── LICENSE
+└── README.md
+```
 
 
 
